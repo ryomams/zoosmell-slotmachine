@@ -1,0 +1,2 @@
+# zoosmell
+Monorepo for anything I've vibecoded. Figured GitHub would be the ideal location.
